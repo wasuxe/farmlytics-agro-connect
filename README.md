@@ -1,14 +1,3 @@
-# Welcome to your Lovable project
-
-## Project info
-
-**URL**: https://lovable.dev/projects/f8735e1d-3f4b-49f2-a827-2c93227ee5c4
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/f8735e1d-3f4b-49f2-a827-2c93227ee5c4) and start prompting.
 
